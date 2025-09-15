@@ -2,8 +2,8 @@ import {NextRequest, NextResponse } from "next/server"
 import { ChatOpenAI } from "@langchain/openai"
 // import { ChatGoogleGenerativeAI } from "@langchain/google-genai"
 // import { AzureChatOpenAI } from "@langchain/openai"
-import { ChatPromptTemplate } from "@langchain/core/prompts"
-import { StringOutputParser } from "@langchain/core/output_parsers"
+// import { ChatPromptTemplate } from "@langchain/core/prompts"
+// import { StringOutputParser } from "@langchain/core/output_parsers"
 
 
 export async function POST(req: NextRequest) {

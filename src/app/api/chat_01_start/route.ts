@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server"
-import { ChatOpenAI,AzureChatOpenAI } from "@langchain/openai"
-import { OPENAI_API_KEY } from '../../../../.next/server/vendor-chunks/@langchain';
+// import { ChatOpenAI,AzureChatOpenAI } from "@langchain/openai"
+// import { OPENAI_API_KEY } from '../../../../.next/server/vendor-chunks/@langchain';
 
 
 // Example
